@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+.venv/
+
+# RAGBench datasets
+data/ragbench/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

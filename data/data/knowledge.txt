@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation, commonly called RAG, combines information retrieval with language generation. Instead of relying only on the knowledge stored in a language model, RAG retrieves relevant documents from an external knowledge base and provides them as context to the language model.
+
+A typical RAG pipeline contains several stages. First, documents are divided into smaller chunks. Each chunk is converted into a numerical vector called an embedding. These embeddings are stored in a vector database. When a user asks a question, the question is also converted into an embedding. The system then retrieves documents that are semantically similar to the question.
+
+FAISS is a library for efficient similarity search over dense vectors. It can be used as the vector store in a RAG system.
+
+Chunk size is an important parameter in RAG. Very small chunks may lose useful context, while very large chunks may contain unnecessary information. Chunk overlap can help preserve information that occurs near the boundary between two chunks.
+
+The retriever is responsible for finding relevant pieces of information from the vector database. A common approach is similarity search, where documents are ranked according to their similarity to the query.
+
+After retrieval, the retrieved documents are provided to a language model as context. The language model then generates an answer based primarily on the retrieved information.
+
+RAG can reduce hallucination by grounding language-model responses in external evidence. However, poor retrieval can still lead to incorrect or unsupported answers.
